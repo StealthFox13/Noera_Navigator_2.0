@@ -1,2 +1,0 @@
-Temporary Noera Navigator access check.
-Created only on an isolated test branch; scheduled for removal after read-back.
